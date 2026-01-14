@@ -5,21 +5,21 @@
 Summary:	A library providing ability to interpret and import Visio diagrams
 Summary(pl.UTF-8):	Biblioteka umożliwiająca interpretowanie i importowanie diagramów Visio
 Name:		libvisio
-Version:	0.1.8
-Release:	3
+Version:	0.1.10
+Release:	1
 License:	MPL v2.0
 Group:		Libraries
 Source0:	https://dev-www.libreoffice.org/src/libvisio/%{name}-%{version}.tar.xz
-# Source0-md5:	5dd24c484c52a50c41b224165775dffb
+# Source0-md5:	7b6f24c51e39827f0934d2a639cd8f76
 URL:		https://wiki.documentfoundation.org/DLP/Libraries/libvisio
-BuildRequires:	autoconf >= 2.65
+BuildRequires:	autoconf >= 2.69
 BuildRequires:	automake >= 1:1.11
 BuildRequires:	boost-devel >= 1.36
 BuildRequires:	doxygen
 BuildRequires:	gperf >= 3
 BuildRequires:	libicu-devel
 BuildRequires:	librevenge-devel >= 0.0
-BuildRequires:	libstdc++-devel >= 6:4.7
+BuildRequires:	libstdc++-devel >= 6:8
 BuildRequires:	libtool
 BuildRequires:	libxml2-devel >= 2.0
 BuildRequires:	perl-base
