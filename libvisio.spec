@@ -5,12 +5,12 @@
 Summary:	A library providing ability to interpret and import Visio diagrams
 Summary(pl.UTF-8):	Biblioteka umożliwiająca interpretowanie i importowanie diagramów Visio
 Name:		libvisio
-Version:	0.1.10
+Version:	0.1.11
 Release:	1
 License:	MPL v2.0
 Group:		Libraries
 Source0:	https://dev-www.libreoffice.org/src/libvisio/%{name}-%{version}.tar.xz
-# Source0-md5:	7b6f24c51e39827f0934d2a639cd8f76
+# Source0-md5:	1b6db975d1325621797bf8073ff78d5d
 URL:		https://wiki.documentfoundation.org/DLP/Libraries/libvisio
 BuildRequires:	autoconf >= 2.69
 BuildRequires:	automake >= 1:1.11
@@ -131,12 +131,12 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc AUTHORS ChangeLog NEWS README
-%attr(755,root,root) %{_libdir}/libvisio-0.1.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libvisio-0.1.so.1
+%{_libdir}/libvisio-0.1.so.*.*.*
+%ghost %{_libdir}/libvisio-0.1.so.1
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libvisio-0.1.so
+%{_libdir}/libvisio-0.1.so
 %{_includedir}/libvisio-0.1
 %{_pkgconfigdir}/libvisio-0.1.pc
 
